@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="icon" href="imgs/favicon.ico" />
+    <link rel="stylesheet" href="css/default_contact.css" />
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  </head>
+  <body>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="hamburger">
+      <i class="fa-solid fa-bars"></i>
+    </label>
+    <nav class="balk">
+      <a href="index.html">Home</a>
+      <a href="cv.html">CV</a>
+      <a href="ervaring.html">Ervaring</a>
+      <a href="hobby.html">Hobby's</a>
+      <a class="actief" href="#">Contact</a>
+    </nav>
+    <main>
+      <section class="contact">
+        <article class="bgfoto">
+          <img src="imgs/a2.jpg" alt="a1" />
+        </article>
+        <article>
+          <div>
+            <h1>CONTACT</h1>
+            <p>Vragen? Contacteer mij via het formulier!</p>
+          </div>
+          <form method="get" action="https://www.tm-statweb.be/mail.php">
+            <div>
+              <label for="voornaam">Voornaam</label>
+              <input
+                type="text"
+                placeholder="Voornaam"
+                name="voornaam"
+                id="voornaam"
+                required
+              />
+            </div>
+            <div>
+              <label for="naam">Naam</label>
+              <input
+                type="text"
+                placeholder="Naam"
+                name="naam"
+                id="naam"
+                required
+              />
+            </div>
+            <div>
+              <label for="email">E-mail</label>
+              <input
+                type="email"
+                placeholder="E-mail"
+                name="email"
+                id="email"
+                required
+              />
+            </div>
+            <div>
+              <label for="selectie">Waar gaat u vraag over?</label>
+              <select name="selectie" id="selectie" required>
+                <option value="" disabled selected>Klik hier</option>
+                <option value="home">Home</option>
+                <option value="cv">CV</option>
+                <option value="ervaring">Ervaring</option>
+                <option value="hobby">Hobby's</option>
+                <option value="contact">Contact</option>
+              </select>
+            </div>
+            <div class="vraag2">
+              <label for="reactie">Stel u vraag hieronder: </label>
+            </div>
+            <div>
+              <textarea
+                name="reactie"
+                id="reactie"
+                cols="40"
+                rows="8"
+                placeholder="Klik hier om te typpen"
+                required
+              ></textarea>
+            </div>
+            <input type="submit" id="submit" class="submit" value="Verzenden">
+          </form>
+          <div class="extrap">
+            <p>Hieronder kun je ook mijn e-mail vinden:</p>
+            <p><span class="mail">adismehinovic123@gmail.com</span></p>
+          </div>
+        </article>
+        <article class="bgfoto"><img src="imgs/a1.jpg" alt="a2" /></article>
+      </section>
+    </main>
+  </body>
+</html>
